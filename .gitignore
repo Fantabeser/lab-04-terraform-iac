@@ -1,0 +1,7 @@
+# Terraform working folder, state, and variable values (can contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+crash.log
